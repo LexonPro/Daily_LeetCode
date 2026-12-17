@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/LexonPro/Daily_LeetCode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/LexonPro/Daily_LeetCode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/LexonPro/Daily_LeetCode/tree/master/0739-daily-temperatures) |
+| [3731-find-missing-elements](https://github.com/LexonPro/Daily_LeetCode/tree/master/3731-find-missing-elements) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/LexonPro/Daily_LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/LexonPro/Daily_LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 ## Two Pointers
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/LexonPro/Daily_LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/LexonPro/Daily_LeetCode/tree/master/0018-4sum) |
 | [0268-missing-number](https://github.com/LexonPro/Daily_LeetCode/tree/master/0268-missing-number) |
+| [3731-find-missing-elements](https://github.com/LexonPro/Daily_LeetCode/tree/master/3731-find-missing-elements) |
 ## Greedy
 |  |
 | ------- |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/LexonPro/Daily_LeetCode/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/LexonPro/Daily_LeetCode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/LexonPro/Daily_LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [3731-find-missing-elements](https://github.com/LexonPro/Daily_LeetCode/tree/master/3731-find-missing-elements) |
 ## Prefix Sum
 |  |
 | ------- |
