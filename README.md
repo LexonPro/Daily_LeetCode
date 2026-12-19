@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/LexonPro/Daily_LeetCode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/LexonPro/Daily_LeetCode/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/LexonPro/Daily_LeetCode/tree/master/0739-daily-temperatures) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/LexonPro/Daily_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3731-find-missing-elements](https://github.com/LexonPro/Daily_LeetCode/tree/master/3731-find-missing-elements) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/LexonPro/Daily_LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/LexonPro/Daily_LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/LexonPro/Daily_LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0844-backspace-string-compare](https://github.com/LexonPro/Daily_LeetCode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/LexonPro/Daily_LeetCode/tree/master/0876-middle-of-the-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/LexonPro/Daily_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/LexonPro/Daily_LeetCode/tree/master/0020-valid-parentheses) |
 | [0844-backspace-string-compare](https://github.com/LexonPro/Daily_LeetCode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/LexonPro/Daily_LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/LexonPro/Daily_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/LexonPro/Daily_LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Sliding Window
 |  |
