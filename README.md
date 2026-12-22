@@ -45,11 +45,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/LexonPro/Daily_LeetCode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/LexonPro/Daily_LeetCode/tree/master/0018-4sum) |
 | [0268-missing-number](https://github.com/LexonPro/Daily_LeetCode/tree/master/0268-missing-number) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/LexonPro/Daily_LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/LexonPro/Daily_LeetCode/tree/master/3731-find-missing-elements) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/LexonPro/Daily_LeetCode/tree/master/0011-container-with-most-water) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/LexonPro/Daily_LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/LexonPro/Daily_LeetCode/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/LexonPro/Daily_LeetCode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/LexonPro/Daily_LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/LexonPro/Daily_LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/LexonPro/Daily_LeetCode/tree/master/3731-find-missing-elements) |
 ## Prefix Sum
 |  |
@@ -88,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/LexonPro/Daily_LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/LexonPro/Daily_LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/LexonPro/Daily_LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/LexonPro/Daily_LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
 | ------- |
@@ -228,4 +232,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3310-remove-methods-from-project](https://github.com/LexonPro/Daily_LeetCode/tree/master/3310-remove-methods-from-project) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/LexonPro/Daily_LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
